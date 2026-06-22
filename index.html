@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Amazon Clone</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <nav>
+        <h2>Amazon Clone</h2>
+
+        <div class="search-box">
+            <input type="text" id="searchInput" placeholder="Search Products">
+            <button onclick="searchProduct()">Search</button>
+        </div>
+
+        <div class="cart">
+            Cart: <span id="cart-count">0</span>
+        </div>
+    </nav>
+
+    <section class="hero">
+        <h1>Welcome to Amazon Clone</h1>
+        <p>Find your favourite products</p>
+    </section>
+
+    <section class="products">
+
+        <div class="card product">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTl4U7-T1Xfghru-UFF24bI8Jc1bTgXvotcp3DRZKRFqw&s=10">
+
+            <h3 onclick="showDetails(
+                'Smartphone',
+                '₹150,000',
+                '128GB Storage, 8GB RAM, 5000mAh Battery'
+            )">
+                Smartphone
+            </h3>
+
+            <p>₹150,000</p>
+
+            <button onclick="addToCart('Smartphone')">
+                Add To Cart
+            </button>
+
+            <button class="remove-btn"
+            onclick="removeFromCart('Smartphone')">
+                Remove
+            </button>
+        </div>
+
+        <div class="card product">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRKvoKf-4xgsSk8IoBZyosqQq4oE3ngBpmhVgExVJlmYQ&s=10">
+
+            <h3 onclick="showDetails(
+                'Laptop',
+                '₹350,000',
+                'Intel i5 Processor, 16GB RAM, 512GB SSD'
+            )">
+                Laptop
+            </h3>
+
+            <p>₹350,000</p>
+
+            <button onclick="addToCart('Laptop')">
+                Add To Cart
+            </button>
+
+            <button class="remove-btn"
+            onclick="removeFromCart('Laptop')">
+                Remove
+            </button>
+        </div>
+
+        <div class="card product">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQt2mQI7qSTHOytj-CCoDmzgvddQBm3r41DirrOso4-5w&s=10">
+
+            <h3 onclick="showDetails(
+                'Headphones',
+                '₹62,000',
+                'Noise Cancellation and Bluetooth Connectivity'
+            )">
+                Headphones
+            </h3>
+
+            <p>₹62,000</p>
+
+            <button onclick="addToCart('Headphones')">
+                Add To Cart
+            </button>
+
+            <button class="remove-btn"
+            onclick="removeFromCart('Headphones')">
+                Remove
+            </button>
+        </div>
+
+        <div class="card product">
+            <img src="https://sothebys-com.brightspotcdn.com/dims4/default/aa3ce03/2147483647/strip/true/crop/2400x2018+0+0/resize/1784x1500!/quality/90/?url=http%3A%2F%2Fsothebys-brightspot.s3.amazonaws.com%2Fdotcom%2F23%2F55%2F5045dabd4ac3af560baff56e3d23%2F6b-richard-mille-rm50-01-czcz6.jpg">
+
+            <h3 onclick="showDetails(
+                'Watch',
+                '₹3,5000000',
+                'christiano ronaldo edition'
+            )">
+                rare watch 
+            </h3>
+
+            <p>₹3,5000000</p>
+
+            <button onclick="addToCart('Watch')">
+                Add To Cart
+            </button>
+
+            <button class="remove-btn"
+            onclick="removeFromCart('Watch')">
+                Remove
+            </button>
+        </div>
+
+    </section>
+
+    <div id="details-box">
+
+        <h2>Product Details</h2>
+
+        <h3 id="product-name"></h3>
+
+        <p id="product-price"></p>
+
+        <p id="product-description"></p>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
